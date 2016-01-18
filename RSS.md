@@ -1,5 +1,14 @@
 ## RSS Feed Fields
 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+  <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+    <channel>
+    </item>
+  </channel>
+</rss>
+```
+
 ### `<channel>`
 
 Feed Setting         | XML Tag
@@ -43,3 +52,12 @@ enclosure url="http://example.com/AllAboutEverythingEpisode3.m4a"
 length="8727310"
 type="audio/x-m4a"
 ```
+
+### Text Encoding
+Use plain text UTF-8 encoding for your podcast feed (no markup or HTML, except as described below).
+
+Tag values are limited to 255 characters, except for <itunes:summary>, which can be up to 4000 characters. Don’t add leading or trailing spaces to your values.
+
+Enclose all portions of your XML that contain embedded links in a CDATA section to prevent formatting issues, and to ensure proper link functionality in the Podcasts app. For example:
+
+<itunes:summary><![CDATA[<a href=“http://www.apple.com”>Apple</a>]]></itunes:summary>
