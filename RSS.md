@@ -43,9 +43,9 @@ Item Subtitle            | `<itunes:subtitle>`
 Item Summary (Formatted) | `<itunes:summary><![CDATA[*]]</itunes:summary>`
 Item Image               | `<itunes:image href="#" />`
 Item Enclosure URL       | `<enclosure url="http://example.com/AllAboutEverythingEpisode3.m4a" length="8727310" type="audio/x-m4a" />`
-Item GUID                | `<guid>http://example.com/podcasts/archive/aae20140615.m4a</guid>`
+Item GUID*               | `<guid>http://example.com/podcasts/archive/aae20140615.m4a</guid>`
 Item Publish Date        | `<pubDate>Wed, 15 Jun 2014 19:00:00 GMT</pubDate>`
-Item Duration        | `<itunes:duration>7:04</itunes:duration>`
+Item Duration            | `<itunes:duration>7:04</itunes:duration>`
 
 ```
 enclosure url="http://example.com/AllAboutEverythingEpisode3.m4a"
@@ -61,6 +61,11 @@ Tag values are limited to 255 characters, except for <itunes:summary>, which can
 Enclose all portions of your XML that contain embedded links in a CDATA section to prevent formatting issues, and to ensure proper link functionality in the Podcasts app. For example:
 
 `<itunes:summary><![CDATA[<a href=“http://www.apple.com”>Apple</a>]]></itunes:summary>`
+
+### `<guid>`
+Every <item> (episode) should have a permanent, case-sensitive GUID (Globally Unique Identifier). When you add episodes to your RSS podcast feed, GUIDs are compared in case-sensitive fashion to determine which episodes are new. If you don’t add the GUID for an episode, the episode URL will be used instead.
+
+The GUID should be assigned to an episode only once and should never change. Assigning new GUIDs to existing episodes may cause issues with your podcast’s listing and chart placement in the iTunes Store.
 
 ### Reference:
 * http://www.apple.com/itunes/podcasts/specs.html#rss
