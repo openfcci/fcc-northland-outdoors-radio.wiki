@@ -1,21 +1,21 @@
 ## RSS Feed Fields
 
-Feed Setting     | XML Tag
----------------- | ----------------
-Title       | `<title>`
-Source URL  | `<link>`
-Language | `<language>en-us</language>`
-Copyright  | `<copyright>`
-Subtitle  | `<itunes:subtitle>`
-Author  | `<itunes:author>`
-Summary | `<itunes:summary>`
-Description  | `<description>`
-Owner Name  | `<itunes:name>` (child of `<itunes:owner>`)
-Owner Email  | `<itunes:email>` (child of `<itunes:owner>`)
-Feed Image  | `<itunes:image href="#" />`
-Category(s)  | `<itunes:category>`
-
 ### `<channel>`
+
+Feed Setting         | XML Tag
+-------------------- | --------------------
+Channel Title        | `<title>`
+Channel Source URL   | `<link>`
+Channel Language     | `<language>en-us</language>`
+Channel Copyright    | `<copyright>`
+Channel Subtitle     | `<itunes:subtitle>`
+Channel Author       | `<itunes:author>`
+Channel Summary      | `<itunes:summary>`
+Channel Description  | `<description>`
+Channel Owner Name   | `<itunes:name>` (child of `<itunes:owner>`)
+Channel Owner Email  | `<itunes:email>` (child of `<itunes:owner>`)
+Channel Feed Image   | `<itunes:image href="#" />`
+Channel Category(s)  | `<itunes:category>`
 
 * `<title>`
 * `<link>`
