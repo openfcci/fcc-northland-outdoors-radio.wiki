@@ -2,10 +2,19 @@
 
 Feed Setting     | XML Tag
 ---------------- | ----------------
-Feed Title  | <title>
-Feed Source URL  | <link>
-Feed Description | Content Cell
-
+Title       | <title>
+Source URL  | <link>
+Description | Content Cell
+Feed *  | <language>
+Feed *  | <copyright>
+Feed *  | <itunes:subtitle>
+Feed *  | <itunes:author>
+Feed *  | <itunes:summary>
+Feed *  | <description>
+Feed *  | <itunes:name> (child of `<itunes:owner>`)
+Feed *  | <itunes:email> (child of `<itunes:owner>`)
+Feed *  | <itunes:image href="#" />
+Feed *  | <itunes:category
 
 ### `<channel>`
 
