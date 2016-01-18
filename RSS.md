@@ -60,4 +60,4 @@ Tag values are limited to 255 characters, except for <itunes:summary>, which can
 
 Enclose all portions of your XML that contain embedded links in a CDATA section to prevent formatting issues, and to ensure proper link functionality in the Podcasts app. For example:
 
-<itunes:summary><![CDATA[<a href=“http://www.apple.com”>Apple</a>]]></itunes:summary>
+`<itunes:summary><![CDATA[<a href=“http://www.apple.com”>Apple</a>]]></itunes:summary>`
