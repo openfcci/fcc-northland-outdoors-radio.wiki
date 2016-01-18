@@ -3,11 +3,10 @@
 Feed Setting     | XML Tag
 ---------------- | ----------------
 Feed/Show Title  | <title>
-  | <link>
 Feed Description | Content Cell
 
+### `<channel>`
 
-### <channel> 
 * `<title>`
 * `<link>`
 * `<language>en-us</language>`
