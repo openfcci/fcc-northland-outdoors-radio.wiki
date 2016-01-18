@@ -1,10 +1,12 @@
 ## RSS Feed Fields
 
+**Feed Overview**
 ```
 <?xml version="1.0" encoding="UTF-8"?>
   <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
     <channel>
-    </item>
+      <item>
+      </item>
   </channel>
 </rss>
 ```
