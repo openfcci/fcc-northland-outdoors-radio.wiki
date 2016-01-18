@@ -24,7 +24,7 @@ Channel Description  | `<description>`
 Channel Owner Name   | `<itunes:name>` (child of `<itunes:owner>`)
 Channel Owner Email  | `<itunes:email>` (child of `<itunes:owner>`)
 Channel Feed Image   | `<itunes:image href="#" />`
-Channel Category(s)  | `<itunes:category>`
+Channel Category(s)* | `<itunes:category>`
 
 ```
 <itunes:owner>
