@@ -26,11 +26,19 @@ Channel Owner Email  | `<itunes:email>` (child of `<itunes:owner>`)
 Channel Feed Image   | `<itunes:image href="#" />`
 Channel Category(s)* | `<itunes:category>`
 
+**Owner**
 ```
 <itunes:owner>
   <itunes:name>John Doe</itunes:name>
   <itunes:email>john.doe@example.com</itunes:email>
 </itunes:owner>
+```
+
+**Categories**
+```
+<itunes:category text="Sports &amp; Recreation">
+  <itunes:category text="Outdoor" />
+</itunes:category>
 ```
 
 ### `<item>`
