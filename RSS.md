@@ -33,7 +33,7 @@ Item Author              | `<itunes:author>`
 Item Subtitle            | `<itunes:subtitle>`
 Item Summary (Formatted) | `<itunes:summary><![CDATA[*]]</itunes:summary>`
 Item Image               | `<itunes:image href="#" />`
-Item Enclosure URL       | `<enclosure url="http://example.com/podcasts/everything/AllAboutEverythingEpisode3.m4a" length="8727310" type="audio/x-m4a" />`
+Item Enclosure URL       | `<enclosure url="http://example.com/AllAboutEverythingEpisode3.m4a" length="8727310" type="audio/x-m4a" />`
 Item GUID                | `<guid>http://example.com/podcasts/archive/aae20140615.m4a</guid>`
 Item Publish Date        | `<pubDate>Wed, 15 Jun 2014 19:00:00 GMT</pubDate>`
 Item Duration        | `<itunes:duration>7:04</itunes:duration>`
