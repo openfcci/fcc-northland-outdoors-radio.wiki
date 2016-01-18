@@ -2,8 +2,10 @@
 
 Feed Setting     | XML Tag
 ---------------- | ----------------
-Feed/Show Title  | <title>
+Feed Title  | <title>
+Feed Source URL  | <link>
 Feed Description | Content Cell
+
 
 ### `<channel>`
 
