@@ -4,16 +4,16 @@ Feed Setting     | XML Tag
 ---------------- | ----------------
 Title       | `<title>`
 Source URL  | `<link>`
-Feed *  | `<language>`
-Feed *  | `<copyright>`
-Feed *  | `<itunes:subtitle>`
-Feed *  | `<itunes:author>`
-Feed *  | `<itunes:summary>`
+Language | `<language>en-us</language>`
+Copyright  | `<copyright>`
+Subtitle  | `<itunes:subtitle>`
+Author  | `<itunes:author>`
+Summary | `<itunes:summary>`
 Description  | `<description>`
-Feed *  | `<itunes:name>` (child of `<itunes:owner>`)
-Feed *  | `<itunes:email>` (child of `<itunes:owner>`)
-Feed *  | `<itunes:image href="#" />`
-Feed *  | `<itunes:category>`
+Owner Name  | `<itunes:name>` (child of `<itunes:owner>`)
+Owner Email  | `<itunes:email>` (child of `<itunes:owner>`)
+Feed Image  | `<itunes:image href="#" />`
+Category(s)  | `<itunes:category>`
 
 ### `<channel>`
 
