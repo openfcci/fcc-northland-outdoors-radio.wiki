@@ -79,3 +79,4 @@ The GUID should be assigned to an episode only once and should never change. Ass
 
 ### Reference:
 * http://www.apple.com/itunes/podcasts/specs.html#rss
+* http://search01.fccinteractive.com/solr/jwplayer_data_shard1_replica1/select?q=media_key:ioUmosfZ&start=0&rows=5&wt=json&indent=true&sort=date+desc
