@@ -67,7 +67,8 @@ type="audio/x-m4a"
 http://content.jwplatform.com/videos/0DSEmpK8.m4a
 
 ```php
-echo '<enclosure url="http://content.jwplatform.com/videos/' . $key . '.m4a" length="8727310" type="audio/x-m4a" />';
+echo '<enclosure url="http://content.jwplatform.com/videos/' . $key 
+      . '.m4a" length="' . $duration . '" type="audio/x-m4a" />';
 ```
 
 ### Text Encoding
