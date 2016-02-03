@@ -66,6 +66,10 @@ type="audio/x-m4a"
 **Example JW URL**
 http://content.jwplatform.com/videos/0DSEmpK8.m4a
 
+```php
+echo '<enclosure url="http://content.jwplatform.com/videos/' . $key . '.m4a" length="8727310" type="audio/x-m4a" />';
+```
+
 ### Text Encoding
 Use plain text UTF-8 encoding for your podcast feed (no markup or HTML, except as described below).
 
