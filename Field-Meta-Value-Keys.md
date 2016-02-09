@@ -1,3 +1,7 @@
+**Useage Notes:**
+* For keys _prefixed_ with _`_options`_, use `get_option('$key')`
+* Otherwise use `get_post_meta($id, '$key', true);`
+
 ### Plugin Options
 
 * JW Key: `options_jw_platform_api_key `
