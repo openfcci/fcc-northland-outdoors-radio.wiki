@@ -66,6 +66,7 @@ station_places_id
 ```
 
 ### Radio Page
+* The contact form is stored & retrieved in the post content for the page. (Necessary for Jetpack functionality)
 ```
 options_upcoming_shows
 options_norad_header_description
