@@ -36,9 +36,9 @@ segment_1_image
 
 **Station Type:**
 ```php
-$station_state = get_the_terms( $id, 'station_type');
+$station_type = get_the_terms( $id, 'station_type');
 # Sanity check to ensure array is populated, prevents parse syntax error.
-if ( $station_state ){ $station_state = $station_state['0']->name; }
+if ( $station_type ){ $station_type = $station_type['0']->name; }
 ```
 
 **Station State:**
