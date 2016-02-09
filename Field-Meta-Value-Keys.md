@@ -1,3 +1,10 @@
+### Plugin Options
+
+* JW Key: `options_jw_platform_api_key `
+* JW Secret: `options_jw_platform_api_secret `
+* Enable Segment Thumbnail/Image Field: `options_segment_thumbnail_image_field `
+* Stations Layout Format: `options_stations_layout`
+
 ### Channel Settings
 ```
 options_podcasts_channel_title
@@ -26,6 +33,8 @@ segment_1_image
 ```
 
 ### Stations Meta
+Station Type: ``
+Station State: ``
 ```
 station_location
 station_name
@@ -38,3 +47,6 @@ station_notes
 station_address
 station_places_id
 ```
+
+### Radio Page
+upcoming_shows
