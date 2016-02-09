@@ -33,8 +33,21 @@ segment_1_image
 ```
 
 ### Stations Meta
-* Station Type: ``
-* Station State: ``
+
+**Station Type:**
+```php
+$station_state = get_the_terms( $id, 'station_type');
+# Sanity check to ensure array is populated, prevents parse syntax error.
+if ( $station_state ){ $station_state = $station_state['0']->name; }
+```
+
+**Station State:**
+```php
+$station_state = get_the_terms( $id, 'station_state');
+# Sanity check to ensure array is populated, prevents parse syntax error.
+if ( $station_state ){ $station_state = $station_state['0']->name; }
+```
+
 ```
 station_location
 station_name
