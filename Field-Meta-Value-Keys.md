@@ -6,8 +6,9 @@
 
 * JW Key: `options_jw_platform_api_key `
 * JW Secret: `options_jw_platform_api_secret `
-* Enable Segment Thumbnail/Image Field: `options_segment_thumbnail_image_field `
+* Radio Page Template Override Enable/Disable: `radio_page_toggle `
 * Stations Layout Format: `options_stations_layout`
+* Enable Segment Thumbnail/Image Field: `options_segment_thumbnail_image_field `
 
 ### Channel Settings
 ```
