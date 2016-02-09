@@ -19,7 +19,7 @@ options_podcasts_channel_owner_e-mail
 ```
 
 ### Podcasts & Segment 1-3 Meta
-Episode Number: `podcast_episode_number `
+* Episode Number: `podcast_episode_number `
 ```
 segment_1_key
 segment_1_title
@@ -33,8 +33,8 @@ segment_1_image
 ```
 
 ### Stations Meta
-Station Type: ``
-Station State: ``
+* Station Type: ``
+* Station State: ``
 ```
 station_location
 station_name
