@@ -25,3 +25,6 @@ Once the fields for all three segments have been entered, click "Publish" to pos
 
 The "Upcoming Shows" section of the "Radio" page can be updated from its corresponding section in the "Podcasts" menu. Use a standard bulleted format as shown in the example above.
 
+## Radio Page
+
+![radio-page](https://cloud.githubusercontent.com/assets/12876929/13088727/0c48b572-d4b3-11e5-8543-c9c9a6622590.png)
