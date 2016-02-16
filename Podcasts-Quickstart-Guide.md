@@ -25,6 +25,12 @@ Once the fields for all three segments have been entered, click "Publish" to pos
 
 The "Upcoming Shows" section of the "Radio" page can be updated from its corresponding section in the "Podcasts" menu. Use a standard bulleted format as shown in the example above.
 
+# Adding Stations
+
+To add a new station, select `"Add New (Station)"` from the Stations menu in the dashboard.
+
+![stations_750px](https://cloud.githubusercontent.com/assets/12876929/13090132/a95b1e30-d4b9-11e5-95e3-e9b094abdaba.png)
+
 ## Radio Page
 
 The default post editor for this page has been replaced by custom fields. Much of the head/footer text of the that is not populated by "Podcasts", "Stations" or "Upcoming Shows" may be updated via the custom fields in the "edit page" screen for the Radio page. 
