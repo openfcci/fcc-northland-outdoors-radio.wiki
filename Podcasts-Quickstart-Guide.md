@@ -27,4 +27,8 @@ The "Upcoming Shows" section of the "Radio" page can be updated from its corresp
 
 ## Radio Page
 
+The default post editor for this page has been replaced by custom fields. Much of the head/footer text of the that is not populated by "Podcasts", "Stations" or "Upcoming Shows" may be updated via the custom fields in the "edit page" screen for the Radio page. 
+
+![radio-page-edit_750](https://cloud.githubusercontent.com/assets/12876929/13088938/0f1e4004-d4b4-11e5-8d9a-84ffe5c1c5da.png)
+
 ![radio-page](https://cloud.githubusercontent.com/assets/12876929/13088727/0c48b572-d4b3-11e5-8543-c9c9a6622590.png)
