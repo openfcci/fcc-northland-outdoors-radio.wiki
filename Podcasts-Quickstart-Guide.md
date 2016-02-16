@@ -19,4 +19,9 @@ To add a new podcast episode, select `"Add Podcast"` from the Podcasts menu in t
 
 Once the fields for all three segments have been entered, click "Publish" to post the new episode. 
 
+### Updating 'Upcoming Shows'
+
+![upcoming shows](https://cloud.githubusercontent.com/assets/12876929/13088333/6fc8ddcc-d4b1-11e5-9704-11a9da3b5784.png)
+
+The "Upcoming Shows" section of the "Radio" page can be updated from its corresponding section in the "Podcasts" menu. Use a standard bulleted format as shown in the example above.
 
