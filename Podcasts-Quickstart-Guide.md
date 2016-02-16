@@ -1,8 +1,12 @@
-![podcasts-dashboard](https://cloud.githubusercontent.com/assets/12876929/13085680/021d9418-d4a5-11e5-9202-e635c37fb1f6.png)
+The Northland Outdoors Radio plugin adds two new custom post types, `"Podcasts` and `"Stations"`. The "Podcasts" and "Stations" post types *do not* display in the main posts list of the site, and is intended to dynamically populate content into other sections such as the "Radio" page feed, the iTunes podcast feed, and the "All Podcasts" and "All Stations" archive pages. 
+
+![dash](https://cloud.githubusercontent.com/assets/12876929/13088187/de2c8328-d4b0-11e5-9612-c2c6a7a78dd6.png)
 
 ### Posting New Podcast Episodes:
 
-To add a new podcast episode, select `"Add Podcast"` from the Podcasts menu in the dashboard.  An episode is single post consisting of all three segments of the weekly show.  The "Podcasts" and "Stations" post types *do not* display in the main posts list of the site, and is intended to dynamically populate content into other sections such as the "Radio" page feed, the iTunes podcast feed, and the "All Podcasts" and "All Stations" archive pages. 
+To add a new podcast episode, select `"Add Podcast"` from the Podcasts menu in the dashboard.  An episode is single post consisting of all three segments of the weekly show.  
+
+![podcasts-dashboard](https://cloud.githubusercontent.com/assets/12876929/13085680/021d9418-d4a5-11e5-9202-e635c37fb1f6.png)
 
 ![podcast requirements](https://cloud.githubusercontent.com/assets/12876929/13086246/fd14c2fe-d4a7-11e5-8b73-1294ef06877f.png)
 
@@ -14,3 +18,5 @@ To add a new podcast episode, select `"Add Podcast"` from the Podcasts menu in t
   - This field will become automatically populated in future updates, but currently needs to be manually entered. 
 
 Once the fields for all three segments have been entered, click "Publish" to post the new episode. 
+
+
