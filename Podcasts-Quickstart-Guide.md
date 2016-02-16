@@ -12,3 +12,5 @@ To add a new podcast episode, select `"Add Podcast"` from the Podcasts menu in t
 4. **Post Link**: Paste the link to the segment's corresponding article post here.
   - The link is not required to publish the podcast episode, but will not be present on the Radio page until entered.
   - This field will become automatically populated in future updates, but currently needs to be manually entered. 
+
+Once the fields for all three segments have been entered, click "Publish" to post the new episode. 
