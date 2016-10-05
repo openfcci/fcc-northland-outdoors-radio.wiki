@@ -8,7 +8,7 @@ To add a new podcast episode, select `"Add Podcast"` from the Podcasts menu in t
 
 ![podcasts-dashboard](https://cloud.githubusercontent.com/assets/12876929/13085680/021d9418-d4a5-11e5-9202-e635c37fb1f6.png)
 
-![podcast requirements](https://cloud.githubusercontent.com/assets/12876929/19119708/41eadbee-8ae6-11e6-8dd6-a1bbe8f88162.png)
+![https://cloud.githubusercontent.com/assets/12876929/13086246/fd14c2fe-d4a7-11e5-8b73-1294ef06877f.png)
 
 1. **JW Player Key:** Paste the KEY from the corresponding JW segment upload here.  If the key is valid, the DURATION, DATE, and SIZE will be automatically populated.
 2. **Title:** Enter the segment title here. (*240 Character limit*)
